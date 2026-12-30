@@ -1,0 +1,5 @@
+Solto demo: static, simulated presentation. No real booking, payment, account, driver or price.
+Map and places: (c) OpenStreetMap contributors (ODbL), Overture Maps. Address numbers: IGN, Base Adresse Nationale (Licence Ouverte 2.0).
+Fonts: Figtree and Unbounded, SIL Open Font License 1.1.
+Built with open source software under MIT and compatible licences: React, React Native for Web, Expo, React Navigation, react-native-svg.
+Place names are shown as map landmarks only. No partnership or endorsement is implied.

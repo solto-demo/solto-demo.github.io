@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solto demo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Clickable demo of Solto, a moto taxi app idea for Saint-Tropez. Demo only: no real booking or payment.">
+<meta name="theme-color" content="#141413">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{color-scheme:light;background:#141413;overflow:hidden;font:16px/1.5 system-ui,sans-serif;display:flex;flex-direction:column}
+#demo{flex:none;background:#ffc629;color:#141413;text-align:center;font-weight:700;font-size:13px;line-height:18px;padding:6px 10px}
+#demo [lang=fr],html[lang=fr] #demo [lang=en]{display:none}html[lang=fr] #demo [lang=fr]{display:inline}
+#root{display:flex;flex:1;min-height:0;width:100%;position:relative;overflow:hidden;background:#141413}
+@media(min-width:560px) and (min-height:560px){
+ body{align-items:center;background:radial-gradient(circle min(62vh,46vw) at 50% 58%,#ffc629 99.6%,transparent) #c3c6c5}
+ #demo{align-self:stretch;background:#141413;color:#ffc629;font-size:15px;padding:9px}
+ #root{flex:none;width:390px;height:min(844px,calc(100% - 78px));margin:auto;border-radius:46px;box-shadow:0 0 0 10px #141413,0 34px 60px -18px #14141399}
+}
+</style>
+<link rel="icon" href="/favicon.ico"/></head>
+<body>
+<div id="demo" role="note"><span lang="en">Demo only — no real booking or payment</span><span lang="fr">Démo seulement : ni réservation ni paiement réels</span></div>
+<noscript><p style="color:#fff;padding:20px">This demo needs JavaScript.</p></noscript>
+<div id="root"></div>
+<script src="/app.76509d44fb.js" defer></script>
+</body>
+</html>
